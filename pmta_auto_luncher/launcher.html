@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Lancement de l’injection</title>
+</head>
+<body>
+  <p>Injection de l'IP en cours...</p>
+  <script >
+
+    document.getElementById("go").addEventListener("click", () => {
+  chrome.tabs.create({
+    url: "launcher.html?ip=192.168.1.100"
+  });
+});
+
+  </script>
+  
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>PMTA IP Launcher</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 250px;
+      padding: 15px;
+    }
+
+    input, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      box-sizing: border-box;
+    }
+
+    button {
+      background-color: #007BFF;
+      color: white;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <h3>Injecter une IP</h3>
+  <input type="text" id="ipInput" placeholder="192.168.1.100">
+  <button id="injectBtn">Lancer</button>
+
+  <hr>
+  <button id="defaultBtn">IP par défaut (192.168.1.100)</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>

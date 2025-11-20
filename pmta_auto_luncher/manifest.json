@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "PMTA Auto IP Injector",
+  "version": "1.0",
+  "description": "Injecte une IP dans PMTA automatiquement depuis une URL",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": [
+    "http://lightisgreen.gm2solution.net/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://lightisgreen.gm2solution.net/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_title": "PMTA Auto Filler"
+  }
+}
